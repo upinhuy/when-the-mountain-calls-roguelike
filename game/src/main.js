@@ -73,7 +73,7 @@ function foeTurn() {
       continue;
     }
     // Otherwise step toward the adventurer (wolves hurry when you are wounded).
-    const steps = foe.glyph === 'w' && p.hp <= 5 ? 2 : 1;
+    const steps = foe.glyph === 'd' && p.hp <= 5 ? 2 : 1;
     for (let s = 0; s < steps; s++) {
       const opts = [[Math.sign(p.x - foe.x), 0], [0, Math.sign(p.y - foe.y)]]
         .filter(([dx, dy]) => dx || dy);
@@ -185,7 +185,7 @@ function shotSetup(name) {
     state.player.x = 14; state.player.y = 9; state.player.hp = 9; state.turn = 41;
     const r = region();
     r.foes = [{ glyph: 'g', name: 'cliff goat', hp: 4, maxHp: 4, dmg: 3, trait: 'charges in a straight line', x: 19, y: 9, intent: null, blind: 0, stunned: 0 },
-              { glyph: 'w', name: 'pass wolf', hp: 3, maxHp: 3, dmg: 2, trait: 'lunges at the wounded', x: 11, y: 5, intent: null, blind: 0, stunned: 0 }];
+              { glyph: 'd', name: 'pass wolf', hp: 3, maxHp: 3, dmg: 2, trait: 'lunges at the wounded', x: 11, y: 5, intent: null, blind: 0, stunned: 0 }];
     r.grid[8][13] = 'T'; r.grid[10][13] = 'T';
     say('The goat lowers its horns — the red tiles are its charge line.');
     say('Choose: attack, cover, stone, brace, rope or ration.');

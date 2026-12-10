@@ -9,7 +9,7 @@ const COLORS = {
   '~': '#7fd4ff', '≈': '#3f8fd2', '=': '#1c2733', 'I': '#bfefff', 'W': '#e8e8ff',
   'R': '#c98a5a', '<': '#ffd98a', '>': '#ffd98a', 'X': '#ffe9a8', '*': '#ffe66d',
   '%': '#ffb35c', '(': '#b8ffb0', '&': '#ff7bd5', '@': '#ffffff',
-  'g': '#ffb35c', 'w': '#ff9a8a', 'c': '#c9a8ff', 'S': '#ff6b6b', 'B': '#ff3b6b',
+  'g': '#ffb35c', 'd': '#ff9a8a', 'c': '#c9a8ff', 'S': '#ff6b6b', 'B': '#ff3b6b',
 };
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
@@ -27,7 +27,7 @@ export function render(state) {
       if (state.player.x === x && state.player.y === y) ch = '@';
       const threatened = threats.has(x + ',' + y) && ch !== '@';
       const bg = threatened ? 'background:#5a1f1f;' : (ch === '@' ? 'background:#3d5a73;' : '');
-      const bold = '@gwcSB&X'.includes(ch) ? 'font-weight:bold;' : '';
+      const bold = '@gdcSB&X'.includes(ch) ? 'font-weight:bold;' : '';
       html += `<span style="color:${COLORS[ch] || '#e8e3d3'};${bg}${bold}">${esc(ch)}</span>`;
     }
     html += '\n';
@@ -58,5 +58,5 @@ export function render(state) {
     <h2>GEAR (opens the way)</h2><div>${gearList}</div>
     ${choiceHtml}
     <h2>LOG</h2><div id="log">${state.log.slice(-4).map(esc).join('<br>')}</div>
-    <div id="credits">Credits: all ASCII art, names and code are original to this game; no external asset packs, libraries or fonts are used. Legend: @ you · g goat · w wolf · c crow · S sentinel · T pine cover · # rock · I/W gates · &gt; east &lt; west.</div>`;
+    <div id="credits">Credits: all ASCII art, names and code are original to this game; no external asset packs, libraries or fonts are used. Legend: @ you · g goat · d wolf · c crow · S sentinel · T pine cover · # rock · I/W gates · &gt; east &lt; west.</div>`;
 }

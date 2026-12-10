@@ -62,7 +62,7 @@ function freeTile(rng, region, avoid) {
 
 const FOE_TYPES = [
   { glyph: 'g', name: 'cliff goat', hp: 4, dmg: 3, trait: 'charges in a straight line' },
-  { glyph: 'w', name: 'pass wolf', hp: 3, dmg: 2, trait: 'lunges at the wounded' },
+  { glyph: 'd', name: 'pass wolf', hp: 3, dmg: 2, trait: 'lunges at the wounded' },
   { glyph: 'c', name: 'ration crow', hp: 2, dmg: 1, trait: 'steals a ration, then flees' },
   { glyph: 'S', name: 'stone sentinel', hp: 7, dmg: 3, trait: 'slams the 3x3 around it' },
 ];
