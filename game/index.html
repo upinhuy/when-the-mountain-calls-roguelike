@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — ASCII Roguelike</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; background:#0b0f14; color:#e8e3d3; font-family: ui-monospace, Menlo, Consolas, monospace; }
+  #wrap { display:flex; gap:14px; padding:14px; max-width:1280px; margin:0 auto; }
+  #left { flex:0 0 auto; }
+  h1 { font-size:26px; margin:0 0 2px; letter-spacing:1px; color:#ffd98a; }
+  #sub { font-size:14px; color:#9fb4c7; margin-bottom:8px; }
+  #map { background:#10161f; border:2px solid #3d5a73; border-radius:8px; padding:10px 12px;
+         font-size:21px; line-height:1.12; letter-spacing:2px; white-space:pre; }
+  #panel { flex:1 1 auto; min-width:300px; background:#121a24; border:2px solid #3d5a73;
+           border-radius:8px; padding:12px 14px; font-size:15px; line-height:1.45; }
+  #panel h2 { font-size:17px; margin:10px 0 4px; color:#ffd98a; }
+  #panel h2:first-child { margin-top:0; }
+  .big { font-size:17px; font-weight:bold; }
+  .quest { color:#ffe9a8; } .clue { color:#a8e6ff; } .gear { color:#b8ffb0; }
+  .danger { color:#ff9a8a; font-weight:bold; } .ok { color:#b8ffb0; }
+  #choice { background:#2a1c10; border:2px solid #e0a458; border-radius:8px; padding:8px 10px; margin-top:8px; }
+  #choice h2 { color:#ffb35c; margin-top:0; }
+  #log { color:#c9d4e0; font-size:14px; min-height:66px; }
+  #keys { color:#8fa6ba; font-size:13px; margin-top:8px; line-height:1.5; }
+  #credits { color:#7d93a8; font-size:12px; margin-top:10px; }
+  .hpbar { color:#ff7b6b; letter-spacing:1px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <div id="left">
+    <h1>WHEN THE MOUNTAIN CALLS</h1>
+    <div id="sub">an original ASCII roguelike &middot; nine regions &middot; one @ &middot; one quest per seed</div>
+    <div id="map" aria-label="ASCII map"></div>
+    <div id="keys">Move/attack: arrows / WASD / HJKL &middot; wait . &middot; brace B &middot; throw stone T (aim: last move dir)<br>
+    gear ability Q &middot; eat ration R &middot; new seed N &middot; death ends the run</div>
+  </div>
+  <div id="panel"></div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
